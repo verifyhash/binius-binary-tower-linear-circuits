@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these verified binary-tower linear circuits, please cite this release."
+title: "Verified Low-Depth XOR Straight-Line Programs for Binius Binary-Tower Linear Operators"
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/binius-binary-tower-linear-circuits"
+keywords:
+  - Binius
+  - binary tower fields
+  - GF(2^128)
+  - GHASH
+  - additive NTT
+  - XOR straight-line programs

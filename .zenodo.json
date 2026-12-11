@@ -1,0 +1,20 @@
+{
+  "title": "Verified Low-Depth XOR Straight-Line Programs for Binius Binary-Tower Linear Operators",
+  "upload_type": "dataset",
+  "description": "<p>Four algebraically verified 2-input XOR straight-line programs (SLPs) for Wiedemann/Fan-Paar binary tower field linear operators used in Binius / FRI-Binius zero-knowledge provers: (1) canonical F_2-linear field isomorphism T_7 -> GF(2)[z]/(z^128+z^7+z^2+z+1) in 2,854 XOR gates at depth 7 (2.81x fewer XORs than direct 8,010-XOR matrix evaluation); (2) T_7 squaring x -> x^2 in 493 XOR gates at depth 7; and (3) FRI-Binius Lin-Chung-Han subspace vanishing polynomial W_6(x) over T_6 = GF(2^64) in 472 XOR gates at depth 8 and 473 XOR gates at depth 7 (2.72x fewer XORs than direct 1,285-XOR evaluation). Includes a zero-dependency standalone Python verifier proving exact matrix identity and field-homomorphism preservation across all basis elements.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Binius",
+    "binary tower fields",
+    "GF(2^128)",
+    "GHASH",
+    "additive NTT",
+    "XOR circuits"
+  ],
+  "version": "1.0.0"
+}
